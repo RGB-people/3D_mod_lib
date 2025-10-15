@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.minecraftforge.net/' }
+        maven { url = 'https://maven.parchmentmc.org' }
+    }
+}
+
+rootProject.name = 'spamton_mod'
+
+// Если 3D Model Library в той же папке
+include ':threedmodellib'
+project(':threedmodellib').projectDir = file('../threedmodellib')

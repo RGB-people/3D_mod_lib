@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[6,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="3d_model_lib"
+version="1.0.0"
+displayName="3D model lib"
+description=""
+authors="RGB_people"
+
+[[dependencies.spamton_mod]]
+modId="forge"
+versionRange="[47.2.0,)"
+mandatory=true
+ordering="NONE"
+side="BOTH"
